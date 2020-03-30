@@ -1,3 +1,3 @@
 # Avenger Repo
 
- **bienvenidos ** a la wiki de los _avengers_!
+ **Bienvenidos** a la wiki de los _avengers_!
